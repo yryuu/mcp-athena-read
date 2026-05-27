@@ -1,0 +1,37 @@
+{
+    "name": "mcp-athena-read",
+    "version": "1.0.0",
+    "description": "MCP server for reading AWS Athena tables and executing queries",
+    "type": "module",
+    "main": "dist/index.js",
+    "bin": {
+        "mcp-athena-read": "dist/index.js"
+    },
+    "scripts": {
+        "build": "tsc",
+        "prepare": "npm run build",
+        "watch": "tsc --watch"
+    },
+    "keywords": [
+        "mcp",
+        "athena",
+        "aws"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "@aws-sdk/client-athena": "^3.0.0",
+        "@aws-sdk/credential-providers": "^3.1054.0",
+        "@aws-sdk/node-http-handler": "^3.370.0",
+        "@modelcontextprotocol/sdk": "^1.0.4",
+        "https-proxy-agent": "^9.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^22.10.5",
+        "tsx": "^4.19.2",
+        "typescript": "^5.7.2"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
